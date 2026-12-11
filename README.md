@@ -1,3 +1,5 @@
+**This repo is archived. If you want to use or extend the library, please take contact and I will reactive it.***
+
 nio-fs-provider
 ===============
 
